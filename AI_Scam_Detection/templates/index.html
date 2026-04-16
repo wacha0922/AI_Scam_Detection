@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Financial Scam Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    🛡 AI Scam Detection System
+</div>
+
+<div class="container">
+
+    <h1>Scan a Message</h1>
+
+    <textarea id="message" placeholder="Paste message here..."></textarea>
+
+    <div class="button-row">
+        <button id="analyze-btn" onclick="checkScam()">
+            <span class="btn-text">Analyze Message</span>
+        </button>
+        <span id="loading-spinner" class="loader hidden"></span>
+    </div>
+
+    <div id="result" class="hidden">
+        <h2 id="status"></h2>
+        <div id="highlighted-message" class="highlight-box hidden"></div>
+        <div class="donut-container">
+            <svg width="160" height="160">
+                <circle class="donut-bg" cx="80" cy="80" r="70"></circle>
+                <circle class="donut-bar" cx="80" cy="80" r="70"></circle>
+            </svg>
+            <div class="donut-text" id="risk">0%</div>
+        </div>
+
+        <div id="explain"></div>
+
+        <a href="/dashboard" class="dash-link">📊 View Dashboard</a>
+    </div>
+
+</div>
+
+<div class="footer">
+    © 2026 AI Scam Detection • Glass UI
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
